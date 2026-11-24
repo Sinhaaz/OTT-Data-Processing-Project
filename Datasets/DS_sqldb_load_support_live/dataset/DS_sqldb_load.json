@@ -1,0 +1,17 @@
+{
+    "name": "DS_sqldb_load",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "LS_sqldb_load",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "sqlload"
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

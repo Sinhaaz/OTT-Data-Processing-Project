@@ -1,0 +1,13 @@
+{
+    "name": "LS_Transform_NotebookSynapse",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "AzureSynapseArtifacts",
+        "typeProperties": {
+            "endpoint": "https://ott-synapse-1.dev.azuresynapse.net",
+            "authentication": "MSI",
+            "workspaceResourceId": "/subscriptions/6d34b036-81ce-4ff9-abc6-1503501ab6b5/resourceGroups/ott-resourcegrp/providers/Microsoft.Synapse/workspaces/ott-synapse-1"
+        }
+    }
+}

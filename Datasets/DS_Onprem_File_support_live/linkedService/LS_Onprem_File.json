@@ -1,0 +1,24 @@
+{
+    "name": "LS_Onprem_File",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "FileServer",
+        "typeProperties": {
+            "host": "C:\\Users\\Gourav\\Downloads\\Project+Files\\Host",
+            "userId": "gourav",
+            "password": {
+                "type": "AzureKeyVaultSecret",
+                "store": {
+                    "referenceName": "LS_KeyVault",
+                    "type": "LinkedServiceReference"
+                },
+                "secretName": "onprem-password"
+            }
+        },
+        "connectVia": {
+            "referenceName": "ott-on-premise-integrationRuntime1",
+            "type": "IntegrationRuntimeReference"
+        }
+    }
+}

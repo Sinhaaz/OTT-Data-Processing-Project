@@ -1,0 +1,23 @@
+{
+    "now": "2026-11-24T10:58:28.858Z",
+    "perfNow": 333538508.8,
+    "diagnosticCorrelation": "6eb5ffd2-9730-4947-92a4-ae66521915a9",
+    "source": "DownloadSupportFiles",
+    "environment": {
+        "productName": "adf",
+        "buildVersion": "1.0.110526.11",
+        "environmentType": 3,
+        "resourceName": "ott-datafactory-adf1",
+        "resourceRegion": "eastus",
+        "resourceGroup": "ott-resourcegrp",
+        "subscriptionId": "6d34b036-81ce-4ff9-abc6-1503501ab6b5",
+        "sessionId": "AEN+B/gBZdfwnIo+2tkhZl",
+        "operationId": "",
+        "gitType": "live",
+        "loggingKey": "88d2bcd0-9417-43b5-996e-d48874cf54fe"
+    },
+    "additionalInfo": {
+        "selectedResource": "DS_Onprem_File",
+        "selectedResourceType": "dataset"
+    }
+}

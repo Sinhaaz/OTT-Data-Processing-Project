@@ -1,0 +1,58 @@
+{
+    "name": "DS_adls_refined",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "LS_adls_ingest",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "Parquet",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "folderPath": "refined_data",
+                "fileSystem": "refined"
+            },
+            "compressionCodec": "snappy"
+        },
+        "schema": [
+            {
+                "name": "Title",
+                "type": "UTF8"
+            },
+            {
+                "name": "Genre",
+                "type": "UTF8"
+            },
+            {
+                "name": "ReleaseDate",
+                "type": "UTF8"
+            },
+            {
+                "name": "Runtime",
+                "type": "INT32"
+            },
+            {
+                "name": "IMDB Score",
+                "type": "DOUBLE"
+            },
+            {
+                "name": "Language",
+                "type": "UTF8"
+            },
+            {
+                "name": "Views",
+                "type": "INT32"
+            },
+            {
+                "name": "AddedDate",
+                "type": "UTF8"
+            },
+            {
+                "name": "IMDB Category",
+                "type": "UTF8"
+            }
+        ]
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

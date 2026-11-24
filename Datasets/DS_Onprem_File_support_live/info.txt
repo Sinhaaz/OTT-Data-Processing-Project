@@ -1,0 +1,6 @@
+selected resource name:		DS_Onprem_File
+selected resource type:		dataset
+factory name:			ott-datafactory-adf1
+factory location:		eastus
+subscription id:		6d34b036-81ce-4ff9-abc6-1503501ab6b5
+time of download (UTC):		Tue, 24 Nov 2026 10:58:28 GMT
