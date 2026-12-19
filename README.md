@@ -13,6 +13,8 @@ flowchart TD
     F --> G[👥 Business Users]
 ```
 
-📜 [Certificate](https://github.com/Sinhaaz/OTT-Data-Processing-Project/blob/main/ADF%2BSynapse%20Analytics%20End%20to%20End%20ETL%20Project%20Certificate.pdf)
+📜 [ADF+Synapse Analytics End to End ETL Project Certificate](https://github.com/Sinhaaz/OTT-Data-Processing-Project/blob/main/ADF%2BSynapse%20Analytics%20End%20to%20End%20ETL%20Project%20Certificate.pdf)
 
-📜 [Project PDF](certificates/certificate.pdf)
+📜 [Project Practical PDF](https://github.com/Sinhaaz/OTT-Data-Processing-Project/blob/main/Azure%20Synapse%20Analytics-ADF%20Project.pdf)
+
+📜 [PPT slides](https://github.com/Sinhaaz/OTT-Data-Processing-Project/blob/main/OTT-%20Project%20PDF.pdf)
